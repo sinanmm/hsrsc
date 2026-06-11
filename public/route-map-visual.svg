@@ -1,0 +1,17 @@
+<svg width="1400" height="820" viewBox="0 0 1400 820" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1400" height="820" rx="36" fill="#F5F8FB"/>
+  <path d="M303 118C334 158 358 197 375 236C392 275 404 312 412 347C420 382 433 418 450 455C468 492 494 530 529 568C563 606 611 650 674 700" stroke="#B08B3E" stroke-width="14" stroke-linecap="round"/>
+  <path d="M674 700C760 654 838 593 906 516C974 439 1040 340 1105 220" stroke="#0D2D52" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="303" cy="118" r="20" fill="#0D2D52"/>
+  <circle cx="412" cy="347" r="18" fill="#0D2D52"/>
+  <circle cx="529" cy="568" r="18" fill="#0D2D52"/>
+  <circle cx="674" cy="700" r="22" fill="#B08B3E"/>
+  <circle cx="906" cy="516" r="18" fill="#0D2D52"/>
+  <circle cx="1105" cy="220" r="20" fill="#0D2D52"/>
+  <rect x="144" y="88" width="230" height="80" rx="18" fill="white" stroke="#D6DDE6"/>
+  <rect x="1024" y="176" width="214" height="80" rx="18" fill="white" stroke="#D6DDE6"/>
+  <rect x="594" y="668" width="202" height="82" rx="18" fill="white" stroke="#D6DDE6"/>
+  <text x="176" y="136" fill="#0D2D52" font-family="Georgia, serif" font-size="28" font-weight="700">South Corridor</text>
+  <text x="1048" y="224" fill="#0D2D52" font-family="Georgia, serif" font-size="28" font-weight="700">North Corridor</text>
+  <text x="628" y="718" fill="#0D2D52" font-family="Georgia, serif" font-size="28" font-weight="700">Central Link</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" fill="#0B1F39"/>
+  <rect width="1600" height="900" fill="url(#paint0_linear)"/>
+  <path d="M92 689C284 582 495 526 725 521C976 515 1192 585 1372 731" stroke="#D9E5F1" stroke-opacity="0.35" stroke-width="18" stroke-linecap="round"/>
+  <path d="M182 579H1300C1322 579 1342 591 1354 609L1455 753H371L150 654C120 641 102 611 102 579H182Z" fill="#EDF3F8"/>
+  <path d="M291 579H1191L1271 665H391L291 579Z" fill="#D7E4EE"/>
+  <path d="M473 579H586V665H442L473 579Z" fill="#0D2D52"/>
+  <path d="M641 579H1015V665H596L641 579Z" fill="#17426C"/>
+  <path d="M1062 579H1182L1238 665H1062V579Z" fill="#0D2D52"/>
+  <circle cx="489" cy="753" r="38" fill="#0D2D52"/>
+  <circle cx="1144" cy="753" r="38" fill="#0D2D52"/>
+  <circle cx="489" cy="753" r="17" fill="#B08B3E"/>
+  <circle cx="1144" cy="753" r="17" fill="#B08B3E"/>
+  <path d="M312 386H1289" stroke="#B08B3E" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 20"/>
+  <defs>
+    <linearGradient id="paint0_linear" x1="185" y1="115" x2="1306" y2="813" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#102D4D"/>
+      <stop offset="0.5" stop-color="#24486E"/>
+      <stop offset="1" stop-color="#0A203A"/>
+    </linearGradient>
+  </defs>
+</svg>

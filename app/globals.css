@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0d2d52;
+  --color-primary-foreground: #ffffff;
+  --color-secondary: #32577f;
+  --color-secondary-foreground: #ffffff;
+  --color-accent: #b08b3e;
+  --color-accent-gold: #b08b3e;
+  --color-accent-foreground: #ffffff;
+  --color-background: #f3f5f7;
+  --color-foreground: #0f2137;
+  --color-card: #ffffff;
+  --color-card-foreground: #0f2137;
+  --color-border: #d6dde6;
+  --color-muted: #eaf0f6;
+  --color-muted-foreground: #5a6b7d;
+  --animate-gradient: gradient 10s ease infinite;
+}
+
+@layer base {
+  :root {
+    --background: var(--color-background);
+    --foreground: var(--color-foreground);
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased selection:bg-primary/20 selection:text-primary;
+    font-family: var(--font-body), Georgia, serif;
+    background-image:
+      radial-gradient(circle at top left, rgba(176, 139, 62, 0.12), transparent 30%),
+      linear-gradient(180deg, rgba(13, 45, 82, 0.02), rgba(13, 45, 82, 0));
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading), Georgia, serif;
+  }
+}
+
+@layer utilities {
+  .container-shell {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .font-heading {
+    font-family: var(--font-heading), Georgia, serif;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .rail-gradient {
+    @apply bg-gradient-to-r from-primary via-secondary to-primary bg-[length:200%_auto] animate-gradient;
+  }
+
+  .panel-sheen {
+    background-image:
+      linear-gradient(135deg, rgba(255, 255, 255, 0.22), transparent 40%),
+      linear-gradient(180deg, rgba(13, 45, 82, 0.04), rgba(13, 45, 82, 0));
+  }
+
+  .navy-overlay {
+    background:
+      linear-gradient(90deg, rgba(7, 24, 44, 0.92), rgba(13, 45, 82, 0.78)),
+      radial-gradient(circle at top right, rgba(176, 139, 62, 0.28), transparent 32%);
+  }
+}
+
+@keyframes gradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
