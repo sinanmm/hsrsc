@@ -16,6 +16,7 @@
   --color-muted: #eaf0f6;
   --color-muted-foreground: #5a6b7d;
   --animate-gradient: gradient 10s ease infinite;
+  --animate-smooth-zoom: smooth-zoom 20s ease-in-out infinite alternate;
 }
 
 @layer base {
@@ -84,4 +85,9 @@
   0% { background-position: 0% 50%; }
   50% { background-position: 100% 50%; }
   100% { background-position: 0% 50%; }
+}
+
+@keyframes smooth-zoom {
+  0% { transform: scale(1); }
+  100% { transform: scale(1.1); }
 }
