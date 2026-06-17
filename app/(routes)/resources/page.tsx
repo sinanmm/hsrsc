@@ -6,11 +6,9 @@ import { Search, FileText, Download, FileQuestion, BookOpen, Newspaper } from "l
 
 const resources = [
   { id: 1, type: "Article", title: "Understanding High-Speed Rail Technology", category: "Awareness", icon: <Newspaper className="h-5 w-5" /> },
-  { id: 2, type: "Report", title: "Socio-Economic Impact Study 2024", category: "Reports", icon: <FileText className="h-5 w-5" /> },
   { id: 3, type: "Brochure", title: "HSRSC Official Information Pamphlet", category: "Brochures", icon: <BookOpen className="h-5 w-5" /> },
   { id: 4, type: "Guide", title: "Land Acquisition Rights & Procedures", category: "Public Communication", icon: <FileText className="h-5 w-5" /> },
   { id: 5, type: "Myth vs Fact", title: "Debunking Environmental Misinformation", category: "Myth vs Fact", icon: <FileQuestion className="h-5 w-5" /> },
-  { id: 6, type: "PDF", title: "Annual Compliance Report 2023", category: "Reports", icon: <Download className="h-5 w-5" /> },
 ]
 
 export default function ResourcesPage() {
@@ -29,7 +27,7 @@ export default function ResourcesPage() {
     <>
       <PageHeader 
         title="Resources & Awareness" 
-        description="Access reports, articles, and factual communication materials."
+        description="Access articles and factual communication materials."
       />
       <section className="py-20 bg-slate-50 min-h-[60vh]">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">

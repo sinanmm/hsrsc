@@ -23,17 +23,17 @@ export default function RouteStationsPage() {
       />
       <section className="py-20">
         <div className="container-shell space-y-10">
-          <div className="grid gap-8 xl:grid-cols-[0.65fr_0.35fr]">
+          <div className="grid gap-8 xl:grid-cols-[0.65fr_0.35fr] xl:items-center">
             <Reveal>
-              <div className="overflow-hidden rounded-[2rem] border border-slate-200 bg-white p-5 shadow-sm">
-                <div className="relative aspect-[16/10] overflow-hidden rounded-[1.5rem] bg-slate-50">
-                  <Image
-                    src="/route-map-visual.svg"
-                    alt="Kerala route map showcase"
-                    fill
-                    className="object-contain p-4"
-                  />
-                </div>
+              <div className="group relative w-full sm:w-[85%] lg:w-[70%] mx-auto overflow-hidden rounded-[2rem] shadow-2xl">
+                <Image
+                  src="/route-map-visual.png"
+                  alt="Kerala route map showcase"
+                  width={1200}
+                  height={1600}
+                  className="w-full h-auto object-cover"
+                  priority
+                />
               </div>
             </Reveal>
             <Reveal delay={0.08}>

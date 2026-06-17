@@ -13,7 +13,6 @@ export const siteConfig = {
     { title: "Awareness", href: "/awareness" },
     { title: "Route & Stations", href: "/route-stations" },
     { title: "Events", href: "/events" },
-    { title: "Reports", href: "/reports" },
     { title: "Contact", href: "/contact" },
   ],
   contact: {
@@ -198,26 +197,7 @@ export const siteConfig = {
       },
     ],
   },
-  reports: [
-    {
-      title: "Public Awareness Brief 2026",
-      category: "Briefing Note",
-      summary: "A concise explainer on the role of HSRSC and why infrastructure literacy matters.",
-      size: "PDF · 1.8 MB",
-    },
-    {
-      title: "Kerala Mobility Context Report",
-      category: "Research Summary",
-      summary: "Overview of transport demand, regional linkages, and public communication priorities.",
-      size: "PDF · 3.2 MB",
-    },
-    {
-      title: "Myth vs Fact Information Pack",
-      category: "Citizen Resource",
-      summary: "Frequently asked questions and clarifications designed for broad public circulation.",
-      size: "PDF · 1.1 MB",
-    },
-  ],
+
   socialLinks: [
     { label: "Email", href: "mailto:contact@hsrsc.org" },
     { label: "WhatsApp", href: "https://wa.me/919447678494" },

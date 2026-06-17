@@ -175,28 +175,18 @@ export function HomeCta() {
                   Encourage informed civic participation in Kerala&apos;s <span className="text-transparent bg-clip-text bg-gradient-to-r from-white to-white/50">transport future</span>
                 </h2>
                 <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/70">
-                  Explore reports, awareness material, route information, and contact channels designed for clear, transparent public communication.
+                  Explore awareness material, route information, and contact channels designed for clear, transparent public communication.
                 </p>
               </div>
               <div className="flex flex-col gap-4 sm:flex-row lg:flex-col lg:min-w-[220px]">
                 <Button size="lg" asChild className="group/btn relative overflow-hidden bg-accent text-white hover:bg-accent/90 shadow-xl shadow-accent/20 border-0 h-14 px-8 rounded-full transition-all duration-300 hover:shadow-accent/40">
-                  <Link href="/reports">
+                  <Link href="/contact">
                     <span className="relative z-10 flex items-center justify-center gap-2 font-semibold">
-                      View Reports
+                      Contact HSRSC
                       <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover/btn:translate-x-1" />
                     </span>
                     {/* Button Sheen Effect */}
                     <div className="absolute inset-0 z-0 bg-gradient-to-r from-transparent via-white/25 to-transparent -translate-x-full transition-transform duration-700 group-hover/btn:translate-x-full"></div>
-                  </Link>
-                </Button>
-                <Button
-                  size="lg"
-                  variant="outline"
-                  asChild
-                  className="group/btn h-14 border-white/20 bg-white/5 text-white hover:bg-white/15 hover:text-white backdrop-blur-md px-8 rounded-full transition-all duration-300 hover:border-white/40"
-                >
-                  <Link href="/contact" className="inline-flex items-center justify-center gap-2 font-semibold">
-                    Contact HSRSC
                   </Link>
                 </Button>
               </div>
